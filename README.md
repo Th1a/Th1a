@@ -45,7 +45,6 @@ Meu objetivo é crescer como desenvolvedor e participar de projetos reais que ge
 
 ## 📫 Como me encontrar
 📧 **Email:** thiagosamp321@gmail.com  
-🐙 **GitHub:** https://github.com/Th1a  
 
 Se quiser trocar ideia, colaborar ou ver meus projetos, fique à vontade para chamar! 😄
 
