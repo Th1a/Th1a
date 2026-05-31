@@ -1,53 +1,99 @@
-# 👋 Olá! Eu sou o Thiago Faria
+# Olá, eu sou Thiago Faria 👋
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas**  
-💻 Desenvolvedor iniciante focado em **Java**, **Python** e **MySQL**  
-🔧 Interesse em **Back-end**, **Qualidade/QA**, **APIs**, **Spring Boot** e **Full Stack**  
-📍 BR – MG
-
----
-
-## 🚀 Sobre mim
-Sou apaixonado por tecnologia e estou sempre buscando aprender coisas novas.  
-Tenho experiência com **controle de qualidade** na indústria automotiva (Stellantis), análise de dados, documentação e rotinas administrativas.  
-
-Atualmente estudo:
-- 🔹 Programação com Java  
-- 🔹 Banco de dados (MySQL)  
-- 🔹 Python para automação e lógica  
-- 🔹 Desenvolvimento de APIs e frameworks modernos
-
-Meu objetivo é crescer como desenvolvedor e participar de projetos reais que gerem impacto.
+🎓 Estudante de Tecnologia da Informação  
+💻 Desenvolvedor Java em formação  
+🚀 Focado em Back-end com Spring Boot e desenvolvimento Full Stack  
+📚 Atualmente estudando APIs REST, Banco de Dados, Spring Boot e desenvolvimento Web
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Sobre mim
 
-**Linguagens:**  
-- Java  
-- Python  
-- SQL (MySQL)
+Sou apaixonado por tecnologia, desenvolvimento de software e resolução de problemas.
 
-**Ferramentas & Tecnologias:**  
-- Git & GitHub  
-- Spring Boot (estudando)  
-- Tkinter (interfaces em Python)  
-- CAD (experiência básica)  
-- Pacote Office  
+Atualmente concentro meus estudos na construção de aplicações web utilizando Java e Spring Boot, buscando desenvolver soluções escaláveis e boas práticas de programação.
 
-**Qualidade (Background Profissional):**  
-- PDCA  
-- MASP  
-- 5W2H  
-- Relatórios de Não Conformidade  
-- Análise e inspeção visual/funcional
-
-
-## 📫 Como me encontrar
-📧 **Email:** thiagosamp321@gmail.com  
-
-Se quiser trocar ideia, colaborar ou ver meus projetos, fique à vontade para chamar! 😄
+Tenho interesse em desenvolvimento Full Stack, integração de sistemas, bancos de dados e arquitetura de aplicações.
 
 ---
 
-### ⭐ *“A tecnologia move o mundo. O esforço transforma a vida.”*
+## Tecnologias e Ferramentas
+
+### Back-end
+- Java
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- APIs REST
+- Maven
+
+### Banco de Dados
+- MySQL
+- PostgreSQL
+- SQL
+
+### Front-end
+- HTML5
+- CSS3
+- JavaScript
+
+### Ferramentas
+- Git
+- GitHub
+- IntelliJ IDEA
+- VS Code
+- Postman
+
+---
+
+## Atualmente Estudando
+
+- Spring Security
+- JWT Authentication
+- Docker
+- Microsserviços
+- React
+- Testes Automatizados
+- Clean Code
+- Design Patterns
+
+---
+
+## Objetivos
+
+✔ Aprimorar minhas habilidades em Spring Boot
+
+✔ Desenvolver aplicações Full Stack completas
+
+✔ Contribuir para projetos Open Source
+
+✔ Construir soluções que gerem valor para empresas e usuários
+
+✔ Evoluir constantemente como desenvolvedor
+
+---
+
+## Projetos em Destaque
+
+📌 Sistema de Cadastro com Java e MySQL
+
+📌 API REST com Spring Boot
+
+📌 Aplicação Web Full Stack
+
+📌 Projetos de estudo focados em arquitetura e boas práticas
+
+---
+
+## Contato
+
+📧 Seu e-mail
+
+💼 LinkedIn
+
+🐙 GitHub
+
+---
+
+> "A tecnologia é uma ferramenta. O valor está em como a utilizamos para resolver problemas reais."
