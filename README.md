@@ -88,11 +88,9 @@ Tenho interesse em desenvolvimento Full Stack, integração de sistemas, bancos 
 
 ## Contato
 
-📧 Seu e-mail
+📧 E-mail :thiagosamp321@gmail.com
 
-💼 LinkedIn
-
-🐙 GitHub
+💼 Linkedin : https://www.linkedin.com/in/thiago-faria-teixeira/
 
 ---
 
