@@ -30,6 +30,6 @@ Desenvolvo soluções web e automações focadas em resolver gargalos operaciona
 ### 📫 Contato
 - **LinkedIn:** [linkedin.com/in/thiago-faria-teixeira](https://www.linkedin.com/in/thiago-faria-teixeira/)
 - **GitHub:** [github.com/Th1a](https://github.com/Th1a)
-- **E-mail:** thiagosamp321@gmail.com
+- **E-mail:**  thiagofariateixeira2004@gmail.com
 
 > *"A tecnologia é uma ferramenta. O valor está em como a utilizamos para resolver problemas reais."*
